@@ -1,0 +1,10 @@
+apiVersion: v2
+name: my-app
+description: Main application chart
+type: application
+version: 0.1.0
+
+dependencies:
+  - name: my-dependency
+    version: "1.0.0"
+    repository: "oci://us-central1-docker.pkg.dev/<PROJECT_ID>/<REPO_NAME>"
